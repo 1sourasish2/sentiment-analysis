@@ -1,0 +1,6 @@
+raw_review,cleaned,Predicted_Sentiment,Confidence,Behavioral_Tag
+The delivery was incredibly fast and the quality is top notch!,delivery incredibly fast quality notch,0,0.6035026665041701,Mixed/Disappointed 😐
+"I am not happy with the battery life, it drains in 2 hours.",not happy battery life drain hour,0,0.5607747251907125,Mixed/Disappointed 😐
+"This is okay, nothing special but it works for the price.",okay special but work price,1,0.5025958045146501,Passive Satisfied 👍
+Complete waste of money. The screen was cracked upon arrival.,complete waste money screen crack arrival,0,0.5212404626834131,Mixed/Disappointed 😐
+"I've used many phones, and this is by far the most reliable one yet.",ve phone far reliable,0,0.5185560436296721,Mixed/Disappointed 😐
